@@ -1,14 +1,16 @@
-import './App.css'
-import { Landing } from './components/Landing'
+import "./App.css";
+import { Skills } from "./components/Skills";
+// import { Landing } from "./components/Landing";
+import { Temp } from "./components/Temp";
 
 function App() {
-  
-
   return (
     <>
-     <Landing />
+      {/*<Landing />*/}
+      <Temp />
+      <Skills />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
